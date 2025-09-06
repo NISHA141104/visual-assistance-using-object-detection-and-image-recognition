@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/main_nav"
+    app:startDestination="@id/fragmentHome">
+
+    <fragment
+        android:id="@+id/fragmentHome"
+        android:name="com.blindcicerone.ui.views.fragments.FragmentHome"
+        android:label="FragmentHome" >
+        <action
+            app:enterAnim="@anim/enter_from_right"
+            app:exitAnim="@anim/exit_to_left"
+            app:popEnterAnim="@anim/enter_from_left"
+            app:popExitAnim="@anim/exit_to_right"
+            android:id="@+id/action_fragmentHome_to_fragmentTextToSpeech"
+            app:destination="@id/fragmentTextToSpeech" />
+        <action
+            app:enterAnim="@anim/enter_from_right"
+            app:exitAnim="@anim/exit_to_left"
+            app:popEnterAnim="@anim/enter_from_left"
+            app:popExitAnim="@anim/exit_to_right"
+            android:id="@+id/action_fragmentHome_to_fragmentObjectDetection"
+            app:destination="@id/fragmentObjectDetection" />
+    </fragment>
+    <fragment
+        android:id="@+id/fragmentObjectDetection"
+        android:name="com.blindcicerone.ui.views.fragments.FragmentObjectDetection"
+        android:label="FragmentObjectDetection" />
+    <fragment
+        android:id="@+id/fragmentTextToSpeech"
+        android:name="com.blindcicerone.ui.views.fragments.FragmentTextToSpeech"
+        android:label="FragmentTextToSpeech" />
+</navigation>
